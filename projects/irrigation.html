@@ -1,113 +1,56 @@
 <!DOCTYPE html>
+
 <html lang="en">
- <head>
-  <meta charset="utf-8"/>
-  <meta content="width=device-width, initial-scale=1" name="viewport"/>
-  <title>
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>
    Smart Irrigation System | Faris Issa
   </title>
-  <meta content="Mechanical engineering portfolio by Faris Issa." name="description"/>
-  <meta content="noindex" name="robots"/>
-  <link href="../assets/style.css" rel="stylesheet"/>
- </head>
- <body>
-  <a class="skip" href="#main">
+<meta content="Mechanical engineering portfolio by Faris Issa." name="description"/>
+<meta content="noindex" name="robots"/>
+<link href="../assets/style.css" rel="stylesheet"/>
+</head>
+<body>
+<a class="skip" href="#main">
    Skip to content
   </a>
-  <header>
-   <nav aria-label="Main navigation" class="wrap">
-    <a class="brand" href="../index.html">
+<header>
+<nav aria-label="Main navigation" class="wrap">
+<a class="brand" href="../index.html">
      FARIS ISSA / ENGINEERING
     </a>
-    <div class="navlinks">
-     <a href="../index.html#about">
+<div class="navlinks">
+<a href="../index.html#about">
       About
      </a>
-     <a aria-current="page" href="../index.html#projects">
+<a aria-current="page" href="../index.html#projects">
       Projects
      </a>
-     <a href="../resume.html">
+<a href="../resume.html">
       Resume
      </a>
-     <a href="../index.html#contact">
+<a href="../index.html#contact">
       Contact
      </a>
-    </div>
-   </nav>
-  </header>
-  <main class="wrap" id="main">
-   <section class="page-intro">
-    <a class="back" href="../index.html#projects">
-     ← All projects
-    </a>
-    <p class="eyebrow">
-     Project 02 / Senior capstone
-    </p>
-    <h1>
-     Smart Irrigation System
-    </h1>
-    <p class="lead">
-     My senior capstone team, Moisture Magic, developed an automated irrigation system that uses soil moisture readings to control watering.
-    </p>
-    <p class="project-label">
-     Senior capstone · Moisture Magic · Team project
-    </p>
-    <div class="tags">
-     <span class="tag">
-      Arduino
-     </span>
-     <span class="tag">
-      Sensors
-     </span>
-     <span class="tag">
-      Fluid systems
-     </span>
-    </div>
-   </section>
-   <section class="section">
-    <p class="eyebrow">
-     Project overview
-    </p>
-    <h2>
-     My work
-    </h2>
-    <div class="details">
-     <article class="panel">
-      <h3>
-       System design
-      </h3>
-      <p>
-       Our system uses an Arduino UNO R4 WiFi, soil moisture sensors, a solenoid valve, drip irrigation hardware and a flow meter. We also built a hand-watered control setup for comparison.
-      </p>
-     </article>
-     <article class="panel">
-      <h3>
-       My contributions
-      </h3>
-      <p>
-       I worked on assembling the system, wiring the sensors and solenoid, and testing the valve response at different soil moisture levels. I helped address fitting issues and worked on collecting flow and moisture data.
-      </p>
-     </article>
-     <article class="panel">
-      <h3>
-       Testing
-      </h3>
-      <p>
-       During a rain event, we observed that the valve stayed closed rather than supplying additional water. We added flow logging to support a comparison with the hand-watered setup.
-      </p>
-     </article>
-    </div>
-   </section>
-  </main>
-  <footer>
-   <div class="wrap footer-flex">
-    <span>
+</div>
+</nav>
+</header>
+<main class="wrap" id="main">
+<section class="page-intro"><a class="back" href="../index.html#projects">← All projects</a><p class="eyebrow">Project 02 / Senior capstone</p><h1>Moisture Magic</h1><p class="lead">My team and I developed a low-cost automated irrigation system for small farms and gardens in Arizona. Our goal was to reduce unnecessary watering by using soil moisture readings instead of relying on a fixed schedule.</p><p class="project-label">Arizona State University · MEE 488/489 · 2026 · Seven-member team</p><div class="tags"><span class="tag">Arduino UNO R4 WiFi</span><span class="tag">Sensors &amp; controls</span><span class="tag">Fluid systems</span><span class="tag">Prototyping</span><span class="tag">Data acquisition</span></div><div class="feature"><figure class="photo cad"><a href="../images/irrigation/system.webp" rel="noopener" target="_blank"><img alt="Our assembled irrigation prototype and its main components." loading="lazy" src="../images/irrigation/system.webp" style="aspect-ratio:auto;max-height:480px;object-fit:contain"/></a><figcaption>Our assembled irrigation prototype and its main components.</figcaption></figure><div><h3>Project objective</h3><p>We wanted to build a system that was affordable, easy to maintain, and able to respond to changes in soil moisture, including after rainfall. We used a single-zone prototype to test the concept before considering a larger installation.</p></div></div><div class="metrics"><div class="metric"><strong>2</strong><span>Comparison planters</span></div><div class="metric"><strong>~27%</strong><span>Estimated dry-day water reduction</span></div><div class="metric"><strong>~37%</strong><span>Estimated reduction including rain days</span></div></div><p class="note" style="margin-top:12px">Water-saving figures are approximate estimates from our capstone analysis, not independently validated field measurements.</p></section>
+<section class="section"><p class="eyebrow">01 / Design</p><h2>How the system works</h2><div class="feature"><div><p>We evaluated different irrigation concepts using a weighted decision matrix, considering cost, water savings, ease of use, reliability and scalability. We selected a moisture-based Arduino system with a relay-controlled, normally closed 12 V solenoid valve.</p><p>The Arduino reads the soil moisture sensors and commands the relay when irrigation is needed. The valve has a separate power supply. An inline filter protects the water path, and the flow meter and SD card logging allow us to track water delivery.</p><p>We used CAD to check how the components would fit together before assembling the prototype. We chose standard, replaceable parts so we could make changes during testing without rebuilding the entire system.</p></div><figure class="photo cad"><a href="../images/irrigation/cad.webp" rel="noopener" target="_blank"><img alt="Isometric CAD view of the preliminary system layout." loading="lazy" src="../images/irrigation/cad.webp" style="aspect-ratio:auto;max-height:480px;object-fit:contain"/></a><figcaption>Isometric CAD view of the preliminary system layout.</figcaption></figure></div><div class="gallery"><figure class="photo cad"><a href="../images/irrigation/control-box.webp" rel="noopener" target="_blank"><img alt="Control enclosure with the Arduino, relay module and breadboard." loading="lazy" src="../images/irrigation/control-box.webp" style="aspect-ratio:auto;max-height:480px;object-fit:contain"/></a><figcaption>Control enclosure with the Arduino, relay module and breadboard.</figcaption></figure><figure class="photo cad"><a href="../images/irrigation/schematic.webp" rel="noopener" target="_blank"><img alt="Electrical schematic from our project report." loading="lazy" src="../images/irrigation/schematic.webp" style="aspect-ratio:auto;max-height:480px;object-fit:contain"/></a><figcaption>Electrical schematic from our project report.</figcaption></figure></div></section>
+<section class="section"><p class="eyebrow">02 / My contributions</p><h2>Assembly, troubleshooting and testing</h2><div class="feature"><div><p>I interviewed a potential user to understand the problems with manually watering plants in Arizona. During prototype development, I worked on assembling the irrigation hardware, wiring the moisture sensors and solenoid, and testing the valve response at different soil moisture levels.</p><p>When we ran into issues with fittings coming loose under pressure, I helped address the connections and retest the plumbing. I also worked on protecting sensor connections from moisture and incorporating flow logging for our water-use comparison.</p><p>One of the most useful tests was during rainfall. We observed that the valve stayed closed when the soil was already wet, which showed the benefit of using sensor feedback rather than a fixed watering schedule.</p></div><figure class="photo cad"><a href="../images/irrigation/early-assembly.webp" rel="noopener" target="_blank"><img alt="Prototype assembly before plant growth." loading="lazy" src="../images/irrigation/early-assembly.webp" style="aspect-ratio:auto;max-height:480px;object-fit:contain"/></a><figcaption>Prototype assembly before plant growth.</figcaption></figure></div></section>
+<section class="section"><p class="eyebrow">03 / Evaluation</p><h2>Comparing automated and manual watering</h2><p class="lead">We used two planters with similar growing conditions, soil and crop types (lettuce and radishes). One served as the manually watered control, and the other used our automated system during the growing phase.</p><div class="details"><article class="panel"><h3>Germination</h3><p>Both planters were manually watered during the first week to establish comparable starting conditions.</p></article><article class="panel"><h3>Growing phase</h3><p>We compared the fixed manual watering approach with the moisture-controlled system and tracked water delivery. Rainfall was considered in the analysis.</p></article></div><div class="gallery"><figure class="photo cad"><a href="../images/irrigation/planters.webp" rel="noopener" target="_blank"><img alt="Side-by-side planter setup during the project." loading="lazy" src="../images/irrigation/planters.webp" style="aspect-ratio:auto;max-height:480px;object-fit:contain"/></a><figcaption>Side-by-side planter setup during the project.</figcaption></figure><figure class="photo cad"><a href="../images/irrigation/growth.webp" rel="noopener" target="_blank"><img alt="Lettuce and radish growth during testing." loading="lazy" src="../images/irrigation/growth.webp" style="aspect-ratio:auto;max-height:480px;object-fit:contain"/></a><figcaption>Lettuce and radish growth during testing.</figcaption></figure></div><div class="outcome"><p class="eyebrow">Results and limitations</p><h3>Functional prototype with estimated water savings</h3><p>Our analysis indicated roughly 27% less irrigation water on dry days and roughly 37% when rain days were included. These figures are estimates from the project comparison rather than independently verified measurements. We demonstrated moisture-based valve operation and rain response while staying below our project budget.</p><p>We still need more testing to establish sensor accuracy, flow-meter accuracy, long-term reliability and performance at a larger scale.</p></div></section>
+<section class="section"><p class="eyebrow">04 / Lessons learned</p><h2>What I would improve</h2><p>If we continued the project, I would focus on improving the valve-control code, weatherproofing the wiring, and calibrating the moisture sensors and flow meter over a wider range of conditions. I would also use a timer-controlled comparison system and a longer testing period to make the water-use analysis more consistent.</p><p>Working on this project helped me understand how mechanical hardware, electrical controls and software have to work together in a real system. It also showed me why testing individual components before integrating the complete system makes troubleshooting easier.</p><p class="note">Team project: Moisture Magic, ASU Mechanical Engineering senior capstone. Images are from our final project report.</p></section></main>
+<footer>
+<div class="wrap footer-flex">
+<span>
      Faris Issa · Mechanical Engineering Portfolio
     </span>
-    <a href="https://www.linkedin.com/in/faris-issa/">
+<a href="https://www.linkedin.com/in/faris-issa/">
      LinkedIn
     </a>
-   </div>
-  </footer>
- </body>
+</div>
+</footer>
+</body>
 </html>
